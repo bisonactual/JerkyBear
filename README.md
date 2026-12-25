@@ -8,6 +8,10 @@ You need a key to use this. Check the PrintNC discord. Its free
 
 This repo has the downloads only: **[Releases](../../releases)**
 
+![JerkyBear part way through a job, with the program on the left and the toolpath on the right](screenshot.png)
+
+*Part way through a job, on a simulated controller.*
+
 ## What it does
 
 - Runs G-code on a grblHAL controller, over USB or the network.
