@@ -4,6 +4,8 @@
 
 BearSender's screens in a program of their own, with jerk-limited jobs on grblHAL. For Windows and Linux.
 
+You need a key to use this. Check the PrintNC discord. Its free
+
 This repo has the downloads only: **[Releases](../../releases)**
 
 ## What it does
@@ -12,6 +14,7 @@ This repo has the downloads only: **[Releases](../../releases)**
 - Limits jerk as well as acceleration, when the controller's firmware can take it. With other grblHAL firmware the same jobs run without jerk limits.
 - Shows how long the job really takes, and how long is left.
 - Its screens are yours to change. Edit a file in the `screens` folder, save, and the window shows it. `screens/CHANGING.md` says how, and `screens/CLANKERS.md` is for your AI assistant.
+  
 
 ## Windows
 
